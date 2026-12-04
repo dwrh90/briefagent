@@ -1,0 +1,28 @@
+{
+  "name": "briefagent",
+  "version": "0.1.0",
+  "description": "BriefAgent — a self-paying research agent on Hedera: sells short on-chain research briefs behind x402 micropayments in HBAR, pays its own costs, and publishes every sale and spend to a public HCS ledger.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node scripts/smoke-test.js",
+    "create-topic": "node scripts/create-topic.js",
+    "sync-ledger": "node scripts/sync-ledger.js"
+  },
+  "dependencies": {
+    "@hiero-ledger/sdk": "^2.91.0",
+    "@x402/core": "^2.0.0",
+    "@x402/express": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "@x402/hedera": "^2.0.0",
+    "dotenv": "^17.0.0",
+    "express": "^5.0.0"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": ""
+}
